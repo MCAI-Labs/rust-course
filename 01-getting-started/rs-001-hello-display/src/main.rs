@@ -23,6 +23,13 @@ mod tests {
     }
 
     #[test]
+    fn width_and_last_representable_frame() {
+        assert_eq!(frame_bytes(65, 8), Some(1040));
+        assert_eq!(frame_bytes(u32::MAX / 2, 1), Some(u32::MAX - 1));
+        assert_eq!(frame_bytes(u32::MAX / 2 + 1, 1), None);
+    }
+
+    #[test]
     fn detects_overflow_in_both_steps() {
         assert_eq!(frame_bytes(u32::MAX, 2), None);
         assert_eq!(frame_bytes(u32::MAX, 1), None);
