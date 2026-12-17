@@ -1,6 +1,6 @@
 # 🦀 Rust 课堂 · 沐宸AI
 
-[沐宸AI 技术网站](https://mcai-labs.github.io/) · [Rust 100 讲专栏](https://mcai-labs.github.io/rust-course/) · [在线阅读 RS-001](https://mcai-labs.github.io/rust-course/rs-001/)
+[沐宸AI 技术网站](https://www.mcai-labs.com/) · [Rust 100 讲专栏](https://www.mcai-labs.com/rust-course/) · [在线阅读 RS-001](https://www.mcai-labs.com/rust-course/rs-001/)
 
 《皮哥的 Rust 100 讲》从一帧画面要占多少内存讲起，逐步学习所有权、错误处理、异步服务和嵌入式开发。100 讲是课程规划，完整课时以本页已上线条目为准。
 
