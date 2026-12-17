@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["01-getting-started/rs-001-hello-display"]
